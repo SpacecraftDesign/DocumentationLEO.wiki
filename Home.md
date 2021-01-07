@@ -3,7 +3,7 @@
 
 # The LEO Subsystem teams will be listed here
 
-You are free to form the subsystems you think are necessary. Keep in mind that your team consists of 6 people, not all fathomable satellite subsystems need to be represented. 
+You are free to form the subsystems you think are necessary. Keep in mind that your team consists of 6 people, not all fathomable satellite subsystems need to be represented. You will also not be constrained to working in a single team, giving everyone the opportunity to explore working on different subsystems. 
 
 # Team 1: 
 [[Meeting Minutes|Meeting Minutes]]
