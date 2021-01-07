@@ -5,7 +5,7 @@
 You are free to form the subsystems you think are necessary.
 
 # Team 1: 
-
+[[Meeting Minutes|Meeting Minutes]]
 # Team 2: 
 
 # Team 3: 
